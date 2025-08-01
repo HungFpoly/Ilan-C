@@ -1,0 +1,31 @@
+{
+  "name": "fgirl-crawler",
+  "version": "1.0.0",
+  "description": "Web crawler for fgirl.ch escort profiles with web interface",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "crawler": "node crawler.js",
+    "install:linux": "./scripts/install-linux.sh",
+    "start:linux": "./scripts/start-crawler.sh",
+    "stop:linux": "./scripts/stop-crawler.sh",
+    "start:pm2": "./scripts/start-crawler.sh --pm2",
+    "start:systemd": "./scripts/start-crawler.sh --systemd"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "bcryptjs": "^2.4.3",
+    "cheerio": "^1.0.0-rc.12",
+    "cors": "^2.8.5",
+    "csv-writer": "^1.6.0",
+    "dotenv": "^17.2.1",
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "helmet": "^7.1.0",
+    "https-proxy-agent": "^7.0.2",
+    "puppeteer": "^21.5.0"
+  },
+  "author": "",
+  "license": "ISC"
+}
